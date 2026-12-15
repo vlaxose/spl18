@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Massive MIMO Channel Estimation for Millimeter Wave Systems via Matrix Completion"
+type: software
+authors:
+  - family-names: "Vlachos"
+    given-names: "Evangelos"
+repository-code: "https://github.com/vlaxose/spl18"
+url: "https://vlachos.science/publication/vlachos-massive-2018/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Massive MIMO Channel Estimation for Millimeter Wave Systems via Matrix Completion"
+  authors:
+    - family-names: "Vlachos"
+      given-names: "Evangelos"
+    - family-names: "Alexandropoulos"
+      given-names: "George C."
+    - family-names: "Thompson"
+      given-names: "J."
+  journal: "IEEE Signal Processing Letters"
+  volume: 25
+  issue: 11
+  start: 1675
+  end: 1679
+  month: 11
+  year: 2018
+  doi: "10.1109/LSP.2018.2870533"
